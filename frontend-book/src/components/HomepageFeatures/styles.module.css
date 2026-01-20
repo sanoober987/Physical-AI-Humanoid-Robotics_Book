@@ -1,0 +1,38 @@
+ /* .features { display: flex; 
+  align-items: center;
+   padding: 2rem 0; 
+   width: 100%; 
+  }
+   
+   .featureSvg {
+     height: 200px; 
+     width: 200px;
+     }  */
+
+.features { 
+  display: flex;
+  align-items: center;
+  padding: 2rem 0; 
+  width: 100%; 
+  gap: 2rem;
+}
+/* Hover effect for the container */
+.features:hover {
+  /* background: linear-gradient(135deg, #50e3c2, #4a90e2); subtle color swap */
+  transform: scale(1.01); /* very slight zoom for depth */
+}
+
+/* Feature SVG styling */
+.featureSvg {
+  height: 200px; 
+  width: 200px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover effect for SVG */
+.features:hover .featureSvg {
+  transform: scale(1.05) rotate(3deg);
+  filter: drop-shadow(0 6px 12px rgba(0,0,0,0.2));
+}
+
+

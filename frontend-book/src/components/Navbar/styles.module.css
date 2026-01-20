@@ -1,0 +1,95 @@
+/* *
+ * CSS module for custom navbar styles
+ */
+
+.navbar {
+  background: linear-gradient(135deg, var(--color-primary-600), var(--color-primary-700));
+  box-shadow: var(--shadow-md);
+  padding: 0.75rem 0;
+  transition: all 0.3s ease;
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: var(--font-size-xl);
+  color: white;
+}
+
+.navbar__title {
+  transition: color 0.2s ease;
+}
+
+.navbar__brand:hover .navbar__title {
+  color: var(--color-secondary-200);
+}
+
+.navbar__items {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.navbar__link {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-md);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.navbar__link:hover {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-secondary-300);
+  transition: width 0.3s ease;
+}
+
+.navbar__link:hover::after {
+  width: 100%;
+}
+
+.navbar__toggle {
+  display: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.1);
+  transition: background 0.2s ease;
+}
+
+.navbar__toggle:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 996px) {
+  .navbar__toggle {
+    display: block;
+  }
+
+  .navbar__items--right {
+    display: none;
+  }
+}
+
+/* Dark mode specific styles */
+ html[data-theme='dark'] .navbar {
+  background: linear-gradient(135deg, var(--color-primary-800), var(--color-primary-900));
+} 
+
+
+
+
